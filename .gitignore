@@ -1,0 +1,21 @@
+# RStudio files
+.Rproj.user/
+.Rproj.user
+*.Rproj
+
+# R history and workspace
+.Rhistory
+.RData
+.Ruserdata
+.here
+
+# renv
+renv/library/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*~
