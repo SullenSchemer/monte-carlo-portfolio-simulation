@@ -116,3 +116,7 @@ install.packages(c("tidyverse", "scales", "glue", "tseries", "nortest"))
 - **Single portfolio**: Fixed three-asset composition; no portfolio optimization or alternative allocations
 
 Realistic extensions: GARCH models, empirical tail distributions, regime-switching models, transaction cost modeling.
+
+# License
+
+MIT
